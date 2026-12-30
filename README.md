@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gokulraj G — Python, Full-Stack & Gen AI Portfolio
 
 An interactive editorial portfolio built with **Next.js 15**, **React 19**, **Three.js (WebGL)**, **Canvas 2D**, **Tailwind CSS v4**, **Neon Postgres**, **Vercel Blob**, and **Gemini AI (`gemini-helium` + `gemini-3.8-flash-lite-tts`)**.
@@ -30,3 +31,6 @@ Open `http://localhost:3000`.
 ## Security Note (Auth Deferred)
 
 Owner authentication for project write/upload routes (`POST /api/projects`, `PATCH/DELETE /api/projects/[id]`, `POST /api/upload`) is intentionally deferred for now. Before deploying publicly to Vercel, add owner session verification inside `src/lib/admin-guard.ts` (`requireProjectWriteAccess`).
+=======
+# Portfolio
+>>>>>>> 740975c2589495d076cd80935038c4959fe51ba9
